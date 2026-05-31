@@ -531,7 +531,7 @@
       <div class="mission-item" onclick="toggleMission(this,'aldo')" data-id="a2">
         <div class="mission-check">&#10003;</div>
         <div class="mission-emoji">🥜</div>
-        <div class="mission-label">Sack tap Danny</div>
+        <div class="mission-label">Sack tap Danny OR give Danny an atomic wedgie — Aldo's choice</div>
         <div class="kill-tag">+2 💀</div>
       </div>
       <div class="mission-item" onclick="toggleMission(this,'aldo')" data-id="a3">
@@ -633,7 +633,7 @@
 <script>
   const state = {
     aldo: { pin: null, locked: true, missions: {} },
-    danny: { pin: null, locked: true, missions: {} }
+    danny: { pin: '1234', locked: true, missions: {} }
   };
 
   let currentInput = '', currentPlayer = '', confirmStage = false, tempPin = '';
